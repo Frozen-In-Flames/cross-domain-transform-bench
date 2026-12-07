@@ -1,0 +1,437 @@
+{
+  "chain": "fact-list-to-verified-entry",
+  "claim": "An encyclopedia entry synthesized only from verified chains of facts.",
+  "method_as_run": [
+    {
+      "input_hash": "735df15e2a9379730c9c89aa8288a4aaa55e947070d8bdf0e5b54de5db6c3867",
+      "label": "encode",
+      "operator": "fact_encoder",
+      "output_hash": "028d762d251d428ac36bb77f5eaf0a9517fb830b0207665ddf7fc2d538b546b0",
+      "params": {},
+      "stage": "encode"
+    },
+    {
+      "input_hash": "028d762d251d428ac36bb77f5eaf0a9517fb830b0207665ddf7fc2d538b546b0",
+      "label": "transform",
+      "operator": "fact_chain_linker",
+      "output_hash": "11b6f4837f64e6f24dce52ecab989d25de870ca2c1acb091ade2d92dcde380dd",
+      "params": {},
+      "stage": "transform"
+    },
+    {
+      "input_hash": "11b6f4837f64e6f24dce52ecab989d25de870ca2c1acb091ade2d92dcde380dd",
+      "label": "render",
+      "operator": "encyclopedia_renderer",
+      "output_hash": "9d2e8af6bbbf173b25804d96baa0e9dd5639ca66fd30a14b5a8382035c2b1cde",
+      "params": {
+        "title": "Rossler Modulation, Verified Entry"
+      },
+      "stage": "render"
+    },
+    {
+      "input_hash": "9d2e8af6bbbf173b25804d96baa0e9dd5639ca66fd30a14b5a8382035c2b1cde",
+      "label": "gate",
+      "operator": "hash_chain_gate",
+      "output_hash": "9d2e8af6bbbf173b25804d96baa0e9dd5639ca66fd30a14b5a8382035c2b1cde",
+      "params": {
+        "min_confidence": 0.8
+      },
+      "stage": "gate",
+      "verdict": {
+        "detail": "weakest cited fact confidence met the threshold",
+        "measurement": {
+          "min_cited_confidence": 0.88
+        },
+        "passed": true,
+        "threshold": 0.8
+      }
+    }
+  ],
+  "output": {
+    "artifact_file": "artifact.md",
+    "artifact_hash": "ffe97a5bd70cf81f9b6a98c154cb4e8b6cb01e5309125d16e7cb190e0f1995ba",
+    "rendered_kind": "entry"
+  },
+  "proof": {
+    "gate": {
+      "detail": "weakest cited fact confidence met the threshold",
+      "measurement": {
+        "min_cited_confidence": 0.88
+      },
+      "operator": "hash_chain_gate",
+      "passed": true,
+      "stage": "gate",
+      "threshold": 0.8
+    },
+    "stage_hashes": {
+      "encode": "028d762d251d428ac36bb77f5eaf0a9517fb830b0207665ddf7fc2d538b546b0",
+      "gate": "9d2e8af6bbbf173b25804d96baa0e9dd5639ca66fd30a14b5a8382035c2b1cde",
+      "render": "9d2e8af6bbbf173b25804d96baa0e9dd5639ca66fd30a14b5a8382035c2b1cde",
+      "transform": "11b6f4837f64e6f24dce52ecab989d25de870ca2c1acb091ade2d92dcde380dd"
+    }
+  },
+  "proof_sheet_file": "/home/hatch/workspace/cross-domain-transform-bench/runs/fact-list-to-verified-entry-f3938a884cbe3691/proof_sheet.json",
+  "run_id": "f3938a884cbe3691",
+  "snapshots": {
+    "encode": {
+      "data": {
+        "count": 9,
+        "facts": {
+          "f1": {
+            "claim": "Rossler modulation depth stays bounded over 10000 integration steps in bench trials",
+            "confidence": 0.95,
+            "id": "f1",
+            "kind": "observation",
+            "links": [
+              "f2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:00:00Z"
+          },
+          "f2": {
+            "claim": "peak normalized y excursion measured at 0.98 of full scale across the trial set",
+            "confidence": 0.9,
+            "id": "f2",
+            "kind": "experimental_result",
+            "links": [
+              "f3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:05:00Z"
+          },
+          "f3": {
+            "claim": "bounded excursion follows from the attractor remaining in its spiral regime at a = 0.2, b = 0.2, c = 5.7",
+            "confidence": 0.88,
+            "id": "f3",
+            "kind": "hypothesis",
+            "links": [
+              "f4"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-06T10:10:00Z"
+          },
+          "f4": {
+            "claim": "an independent re-run with a second seed reproduced the bounded excursion within tolerance",
+            "confidence": 0.92,
+            "id": "f4",
+            "kind": "verification",
+            "links": [
+              "f5"
+            ],
+            "reproducible": true,
+            "source": "bench verification run, 2026-12-06",
+            "timestamp": "2026-12-06T10:15:00Z"
+          },
+          "f5": {
+            "claim": "Rossler y modulation at the standard parameters is safe as a bounded control signal for audio depth up to 0.5",
+            "confidence": 0.97,
+            "id": "f5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "derived from f1 to f4",
+            "timestamp": "2026-12-06T10:20:00Z"
+          },
+          "g1": {
+            "claim": "a second attractor candidate showed intermittent bursting in early trials",
+            "confidence": 0.93,
+            "id": "g1",
+            "kind": "observation",
+            "links": [
+              "g2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:00:00Z"
+          },
+          "g2": {
+            "claim": "bursting correlated with integration step above 0.02",
+            "confidence": 0.91,
+            "id": "g2",
+            "kind": "experimental_result",
+            "links": [
+              "g3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:05:00Z"
+          },
+          "g3": {
+            "claim": "step size, not parameter drift, drives the bursting",
+            "confidence": 0.89,
+            "id": "g3",
+            "kind": "hypothesis",
+            "links": [
+              "g5"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-05T09:10:00Z"
+          },
+          "g5": {
+            "claim": "integration step must stay at or below 0.01 for this attractor family",
+            "confidence": 0.94,
+            "id": "g5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "unverified derivation",
+            "timestamp": "2026-12-05T09:15:00Z"
+          }
+        }
+      },
+      "kind": "fact_index"
+    },
+    "input": {
+      "data": {
+        "facts": [
+          {
+            "claim": "Rossler modulation depth stays bounded over 10000 integration steps in bench trials",
+            "confidence": 0.95,
+            "id": "f1",
+            "kind": "observation",
+            "links": [
+              "f2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:00:00Z"
+          },
+          {
+            "claim": "peak normalized y excursion measured at 0.98 of full scale across the trial set",
+            "confidence": 0.9,
+            "id": "f2",
+            "kind": "experimental_result",
+            "links": [
+              "f3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:05:00Z"
+          },
+          {
+            "claim": "bounded excursion follows from the attractor remaining in its spiral regime at a = 0.2, b = 0.2, c = 5.7",
+            "confidence": 0.88,
+            "id": "f3",
+            "kind": "hypothesis",
+            "links": [
+              "f4"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-06T10:10:00Z"
+          },
+          {
+            "claim": "an independent re-run with a second seed reproduced the bounded excursion within tolerance",
+            "confidence": 0.92,
+            "id": "f4",
+            "kind": "verification",
+            "links": [
+              "f5"
+            ],
+            "reproducible": true,
+            "source": "bench verification run, 2026-12-06",
+            "timestamp": "2026-12-06T10:15:00Z"
+          },
+          {
+            "claim": "Rossler y modulation at the standard parameters is safe as a bounded control signal for audio depth up to 0.5",
+            "confidence": 0.97,
+            "id": "f5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "derived from f1 to f4",
+            "timestamp": "2026-12-06T10:20:00Z"
+          },
+          {
+            "claim": "a second attractor candidate showed intermittent bursting in early trials",
+            "confidence": 0.93,
+            "id": "g1",
+            "kind": "observation",
+            "links": [
+              "g2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:00:00Z"
+          },
+          {
+            "claim": "bursting correlated with integration step above 0.02",
+            "confidence": 0.91,
+            "id": "g2",
+            "kind": "experimental_result",
+            "links": [
+              "g3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:05:00Z"
+          },
+          {
+            "claim": "step size, not parameter drift, drives the bursting",
+            "confidence": 0.89,
+            "id": "g3",
+            "kind": "hypothesis",
+            "links": [
+              "g5"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-05T09:10:00Z"
+          },
+          {
+            "claim": "integration step must stay at or below 0.01 for this attractor family",
+            "confidence": 0.94,
+            "id": "g5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "unverified derivation",
+            "timestamp": "2026-12-05T09:15:00Z"
+          }
+        ]
+      },
+      "kind": "fact_list"
+    },
+    "render": {
+      "data": {
+        "cited_fact_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "complete_chains": 1,
+        "text": "Observation: Rossler modulation depth stays bounded over 10000 integration steps in bench trials Result: peak normalized y excursion measured at 0.98 of full scale across the trial set Hypothesis: bounded excursion follows from the attractor remaining in its spiral regime at a = 0.2, b = 0.2, c = 5.7 Verification: an independent re-run with a second seed reproduced the bounded excursion within tolerance Principle: Rossler y modulation at the standard parameters is safe as a bounded control signal for audio depth up to 0.5",
+        "title": "Rossler Modulation, Verified Entry"
+      },
+      "kind": "entry"
+    },
+    "transform": {
+      "data": {
+        "chains": [
+          [
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5"
+          ]
+        ],
+        "count": 9,
+        "facts": {
+          "f1": {
+            "claim": "Rossler modulation depth stays bounded over 10000 integration steps in bench trials",
+            "confidence": 0.95,
+            "id": "f1",
+            "kind": "observation",
+            "links": [
+              "f2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:00:00Z"
+          },
+          "f2": {
+            "claim": "peak normalized y excursion measured at 0.98 of full scale across the trial set",
+            "confidence": 0.9,
+            "id": "f2",
+            "kind": "experimental_result",
+            "links": [
+              "f3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-06",
+            "timestamp": "2026-12-06T10:05:00Z"
+          },
+          "f3": {
+            "claim": "bounded excursion follows from the attractor remaining in its spiral regime at a = 0.2, b = 0.2, c = 5.7",
+            "confidence": 0.88,
+            "id": "f3",
+            "kind": "hypothesis",
+            "links": [
+              "f4"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-06T10:10:00Z"
+          },
+          "f4": {
+            "claim": "an independent re-run with a second seed reproduced the bounded excursion within tolerance",
+            "confidence": 0.92,
+            "id": "f4",
+            "kind": "verification",
+            "links": [
+              "f5"
+            ],
+            "reproducible": true,
+            "source": "bench verification run, 2026-12-06",
+            "timestamp": "2026-12-06T10:15:00Z"
+          },
+          "f5": {
+            "claim": "Rossler y modulation at the standard parameters is safe as a bounded control signal for audio depth up to 0.5",
+            "confidence": 0.97,
+            "id": "f5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "derived from f1 to f4",
+            "timestamp": "2026-12-06T10:20:00Z"
+          },
+          "g1": {
+            "claim": "a second attractor candidate showed intermittent bursting in early trials",
+            "confidence": 0.93,
+            "id": "g1",
+            "kind": "observation",
+            "links": [
+              "g2"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:00:00Z"
+          },
+          "g2": {
+            "claim": "bursting correlated with integration step above 0.02",
+            "confidence": 0.91,
+            "id": "g2",
+            "kind": "experimental_result",
+            "links": [
+              "g3"
+            ],
+            "reproducible": true,
+            "source": "bench trial log, 2026-12-05",
+            "timestamp": "2026-12-05T09:05:00Z"
+          },
+          "g3": {
+            "claim": "step size, not parameter drift, drives the bursting",
+            "confidence": 0.89,
+            "id": "g3",
+            "kind": "hypothesis",
+            "links": [
+              "g5"
+            ],
+            "reproducible": true,
+            "source": "design note, Polished Raw module",
+            "timestamp": "2026-12-05T09:10:00Z"
+          },
+          "g5": {
+            "claim": "integration step must stay at or below 0.01 for this attractor family",
+            "confidence": 0.94,
+            "id": "g5",
+            "kind": "derived_principle",
+            "links": [],
+            "reproducible": true,
+            "source": "unverified derivation",
+            "timestamp": "2026-12-05T09:15:00Z"
+          }
+        }
+      },
+      "kind": "fact_graph"
+    }
+  },
+  "status": "completed"
+}

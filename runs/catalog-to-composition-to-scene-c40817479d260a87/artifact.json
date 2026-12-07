@@ -1,0 +1,190 @@
+{
+  "contract": "Musical Scene as source of truth (Open Music Creation System)",
+  "tempo_bpm": 96,
+  "title": "Bench Composition Scene",
+  "tracks": [
+    {
+      "notes": [
+        {
+          "dur": 0.25,
+          "freq": 261.6256,
+          "grain_id": "Static Bloom/Bridge/10",
+          "midi": 60,
+          "start": 0.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 184.9972,
+          "grain_id": "Static Bloom/Bridge/4",
+          "midi": 54,
+          "start": 0.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 146.8324,
+          "grain_id": "Static Bloom/Bridge/12",
+          "midi": 50,
+          "start": 0.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 155.5635,
+          "grain_id": "Static Bloom/Bridge/1",
+          "midi": 51,
+          "start": 0.75
+        }
+      ],
+      "section": "Bridge"
+    },
+    {
+      "notes": [
+        {
+          "dur": 0.25,
+          "freq": 277.1826,
+          "grain_id": "Ember Line/Chorus/4",
+          "midi": 61,
+          "start": 0.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 311.127,
+          "grain_id": "Ember Line/Chorus/6",
+          "midi": 63,
+          "start": 0.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 415.3047,
+          "grain_id": "Ember Line/Chorus/23",
+          "midi": 68,
+          "start": 0.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 261.6256,
+          "grain_id": "Ember Line/Chorus/3",
+          "midi": 60,
+          "start": 0.75
+        },
+        {
+          "dur": 0.25,
+          "freq": 233.0819,
+          "grain_id": "Ember Line/Chorus/13",
+          "midi": 58,
+          "start": 1.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 246.9417,
+          "grain_id": "Ember Line/Chorus/2",
+          "midi": 59,
+          "start": 1.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 293.6648,
+          "grain_id": "Ember Line/Chorus/5",
+          "midi": 62,
+          "start": 1.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 261.6256,
+          "grain_id": "Ember Line/Chorus/27",
+          "midi": 60,
+          "start": 1.75
+        }
+      ],
+      "section": "Chorus"
+    },
+    {
+      "notes": [
+        {
+          "dur": 0.25,
+          "freq": 123.4708,
+          "grain_id": "Ember Line/Verse/26",
+          "midi": 47,
+          "start": 0.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 138.5913,
+          "grain_id": "Ember Line/Verse/4",
+          "midi": 49,
+          "start": 0.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 130.8128,
+          "grain_id": "Ember Line/Verse/15",
+          "midi": 48,
+          "start": 0.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 146.8324,
+          "grain_id": "Ember Line/Verse/5",
+          "midi": 50,
+          "start": 0.75
+        },
+        {
+          "dur": 0.25,
+          "freq": 207.6523,
+          "grain_id": "Ember Line/Verse/35",
+          "midi": 56,
+          "start": 1.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 130.8128,
+          "grain_id": "Ember Line/Verse/27",
+          "midi": 48,
+          "start": 1.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 130.8128,
+          "grain_id": "Ember Line/Verse/3",
+          "midi": 48,
+          "start": 1.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 110.0,
+          "grain_id": "Ember Line/Verse/36",
+          "midi": 45,
+          "start": 1.75
+        },
+        {
+          "dur": 0.25,
+          "freq": 164.8138,
+          "grain_id": "Ember Line/Verse/7",
+          "midi": 52,
+          "start": 2.0
+        },
+        {
+          "dur": 0.25,
+          "freq": 123.4708,
+          "grain_id": "Ember Line/Verse/14",
+          "midi": 47,
+          "start": 2.25
+        },
+        {
+          "dur": 0.25,
+          "freq": 138.5913,
+          "grain_id": "Ember Line/Verse/40",
+          "midi": 49,
+          "start": 2.5
+        },
+        {
+          "dur": 0.25,
+          "freq": 138.5913,
+          "grain_id": "Ember Line/Verse/40",
+          "midi": 49,
+          "start": 2.75
+        }
+      ],
+      "section": "Verse"
+    }
+  ]
+}

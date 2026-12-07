@@ -1,0 +1,121 @@
+{
+  "chain": "spectrum-to-color-to-world",
+  "claim": "An image (here, a layered world) painted by the spectrum of a sound.",
+  "method_as_run": [
+    {
+      "input_hash": "7e7fb23c36ce40cc9d3f2f720aa9a3dfedc8553019b9469a579dbcc86d5b4394",
+      "label": "encode",
+      "operator": "wav_spectrum_encoder",
+      "output_hash": "248efa5bc627183363902e494f148c5c1cb711ef351112516b6b7850e2cbe3f0",
+      "params": {},
+      "stage": "encode"
+    },
+    {
+      "input_hash": "248efa5bc627183363902e494f148c5c1cb711ef351112516b6b7850e2cbe3f0",
+      "label": "transform",
+      "operator": "spectral_band_mapper",
+      "output_hash": "a098bae211927dbb62e488ab8f469d288181bef2ec72b142ea89cff421eb7291",
+      "params": {},
+      "stage": "transform"
+    },
+    {
+      "input_hash": "a098bae211927dbb62e488ab8f469d288181bef2ec72b142ea89cff421eb7291",
+      "label": "render",
+      "operator": "realms_world_renderer",
+      "output_hash": "38535c6306b66a5bfd6262b9161b45b99ae73415868221986c0eae877f722d9f",
+      "params": {
+        "seed": 1
+      },
+      "stage": "render"
+    },
+    {
+      "input_hash": "38535c6306b66a5bfd6262b9161b45b99ae73415868221986c0eae877f722d9f",
+      "label": "gate",
+      "operator": "palette_world_gate",
+      "output_hash": "38535c6306b66a5bfd6262b9161b45b99ae73415868221986c0eae877f722d9f",
+      "params": {
+        "min_total_energy": 1000000.0
+      },
+      "stage": "gate",
+      "verdict": {
+        "detail": "source spectrum total energy met the threshold",
+        "measurement": 18841600.5194,
+        "passed": true,
+        "threshold": 1000000.0
+      }
+    }
+  ],
+  "output": {
+    "artifact_file": "artifact.html",
+    "artifact_hash": "4afaf74fc4a7c8df471c4778985b26dcbb10091d1f786f07753b7b73fc204990",
+    "rendered_kind": "world"
+  },
+  "proof": {
+    "gate": {
+      "detail": "source spectrum total energy met the threshold",
+      "measurement": 18841600.5194,
+      "operator": "palette_world_gate",
+      "passed": true,
+      "stage": "gate",
+      "threshold": 1000000.0
+    },
+    "stage_hashes": {
+      "encode": "248efa5bc627183363902e494f148c5c1cb711ef351112516b6b7850e2cbe3f0",
+      "gate": "38535c6306b66a5bfd6262b9161b45b99ae73415868221986c0eae877f722d9f",
+      "render": "38535c6306b66a5bfd6262b9161b45b99ae73415868221986c0eae877f722d9f",
+      "transform": "a098bae211927dbb62e488ab8f469d288181bef2ec72b142ea89cff421eb7291"
+    }
+  },
+  "proof_sheet_file": "/home/hatch/workspace/cross-domain-transform-bench/runs/spectrum-to-color-to-world-5c210a41af079634/proof_sheet.json",
+  "run_id": "5c210a41af079634",
+  "snapshots": {
+    "encode": {
+      "data": {
+        "bands": {
+          "high": 13270793.4101,
+          "low": 1476192.2949,
+          "mid": 4094614.8144
+        },
+        "peak_freq": 6000.0,
+        "sample_rate": 16000,
+        "total_energy": 18841600.5194
+      },
+      "kind": "spectrum"
+    },
+    "input": {
+      "data": null,
+      "hash": "7e7fb23c36ce40cc9d3f2f720aa9a3dfedc8553019b9469a579dbcc86d5b4394",
+      "hash_only": true,
+      "kind": "audio"
+    },
+    "render": {
+      "data": {
+        "layers": {
+          "foreground": "#4c1808",
+          "midground": "#992f11",
+          "sky": "#ff4f1c"
+        },
+        "palette": {
+          "b": 28,
+          "g": 79,
+          "r": 255
+        },
+        "portal_hue_degrees": 13.48,
+        "seed": 1
+      },
+      "kind": "world"
+    },
+    "transform": {
+      "data": {
+        "palette": {
+          "b": 28,
+          "g": 79,
+          "r": 255
+        },
+        "total_energy": 18841600.5194
+      },
+      "kind": "palette"
+    }
+  },
+  "status": "completed"
+}

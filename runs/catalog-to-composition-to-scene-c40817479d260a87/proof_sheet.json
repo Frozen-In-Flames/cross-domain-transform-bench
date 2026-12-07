@@ -1,0 +1,1241 @@
+{
+  "chain": "catalog-to-composition-to-scene",
+  "claim": "A catalog becomes a sampled composition becomes a Musical Scene.",
+  "method_as_run": [
+    {
+      "input_hash": "aa7b71c89ac4e217c47e17ae3e93f8aa5074d180a2362ed5664a416cfe0ad4de",
+      "label": "encode",
+      "operator": "catalog_encoder",
+      "output_hash": "60e51029bf3bc221f3d907dea0250a69e6eb26857ccb5869a4b3a8233ac137b6",
+      "params": {},
+      "stage": "encode"
+    },
+    {
+      "input_hash": "60e51029bf3bc221f3d907dea0250a69e6eb26857ccb5869a4b3a8233ac137b6",
+      "label": "transform",
+      "operator": "stratified_sampler",
+      "output_hash": "977ebb76f51cac96f63f7955a097e6cbe3255e58f91ba97837d2d17ceeeb6a29",
+      "params": {
+        "count": 24,
+        "seed": 7
+      },
+      "stage": "transform"
+    },
+    {
+      "input_hash": "977ebb76f51cac96f63f7955a097e6cbe3255e58f91ba97837d2d17ceeeb6a29",
+      "label": "transform_2",
+      "operator": "temperament_mapper",
+      "output_hash": "59f73b1353b277dfe4498ecfaadca1e593f046001e41d8e1f8849b9a7e385855",
+      "params": {
+        "division": 12
+      },
+      "stage": "transform"
+    },
+    {
+      "input_hash": "59f73b1353b277dfe4498ecfaadca1e593f046001e41d8e1f8849b9a7e385855",
+      "label": "render",
+      "operator": "scene_renderer",
+      "output_hash": "ba366002a7998afcf3f0f112cdc18bb3765346c780f0932a73a318a0ae906797",
+      "params": {
+        "title": "Bench Composition Scene"
+      },
+      "stage": "render"
+    },
+    {
+      "input_hash": "ba366002a7998afcf3f0f112cdc18bb3765346c780f0932a73a318a0ae906797",
+      "label": "gate",
+      "operator": "composition_gate",
+      "output_hash": "ba366002a7998afcf3f0f112cdc18bb3765346c780f0932a73a318a0ae906797",
+      "params": {
+        "tolerance": 0.25
+      },
+      "stage": "gate",
+      "verdict": {
+        "detail": "largest section proportion deviation within the tolerance",
+        "measurement": {
+          "max_proportion_deviation": 0.0,
+          "section": null
+        },
+        "passed": true,
+        "threshold": 0.25
+      }
+    }
+  ],
+  "output": {
+    "artifact_file": "artifact.json",
+    "artifact_hash": "dbf04b242915cb6a362a6020fe31644a7c0432be748f8ba249e360c714224a5a",
+    "rendered_kind": "scene"
+  },
+  "proof": {
+    "gate": {
+      "detail": "largest section proportion deviation within the tolerance",
+      "measurement": {
+        "max_proportion_deviation": 0.0,
+        "section": null
+      },
+      "operator": "composition_gate",
+      "passed": true,
+      "stage": "gate",
+      "threshold": 0.25
+    },
+    "stage_hashes": {
+      "encode": "60e51029bf3bc221f3d907dea0250a69e6eb26857ccb5869a4b3a8233ac137b6",
+      "gate": "ba366002a7998afcf3f0f112cdc18bb3765346c780f0932a73a318a0ae906797",
+      "render": "ba366002a7998afcf3f0f112cdc18bb3765346c780f0932a73a318a0ae906797",
+      "transform": "977ebb76f51cac96f63f7955a097e6cbe3255e58f91ba97837d2d17ceeeb6a29",
+      "transform_2": "59f73b1353b277dfe4498ecfaadca1e593f046001e41d8e1f8849b9a7e385855"
+    }
+  },
+  "proof_sheet_file": "/home/hatch/workspace/cross-domain-transform-bench/runs/catalog-to-composition-to-scene-c40817479d260a87/proof_sheet.json",
+  "run_id": "c40817479d260a87",
+  "snapshots": {
+    "encode": {
+      "data": {
+        "population": [
+          {
+            "grain_id": "Ember Line/Verse/0",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/1",
+            "midi": 46,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/2",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/3",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/4",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/5",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/6",
+            "midi": 51,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/7",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/8",
+            "midi": 53,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/9",
+            "midi": 54,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/10",
+            "midi": 55,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/11",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/12",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/13",
+            "midi": 46,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/14",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/15",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/16",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/17",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/18",
+            "midi": 51,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/19",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/20",
+            "midi": 53,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/21",
+            "midi": 54,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/22",
+            "midi": 55,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/23",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/24",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/25",
+            "midi": 46,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/26",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/27",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/28",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/29",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/30",
+            "midi": 51,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/31",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/32",
+            "midi": 53,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/33",
+            "midi": 54,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/34",
+            "midi": 55,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/35",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/36",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/37",
+            "midi": 46,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/38",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/39",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/40",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/41",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/42",
+            "midi": 51,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/43",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/44",
+            "midi": 53,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/45",
+            "midi": 54,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/46",
+            "midi": 55,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/47",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/0",
+            "midi": 57,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/1",
+            "midi": 58,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/2",
+            "midi": 59,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/3",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/4",
+            "midi": 61,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/5",
+            "midi": 62,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/6",
+            "midi": 63,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/7",
+            "midi": 64,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/8",
+            "midi": 65,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/9",
+            "midi": 66,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/10",
+            "midi": 67,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/11",
+            "midi": 68,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/12",
+            "midi": 57,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/13",
+            "midi": 58,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/14",
+            "midi": 59,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/15",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/16",
+            "midi": 61,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/17",
+            "midi": 62,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/18",
+            "midi": 63,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/19",
+            "midi": 64,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/20",
+            "midi": 65,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/21",
+            "midi": 66,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/22",
+            "midi": 67,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/23",
+            "midi": 68,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/24",
+            "midi": 57,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/25",
+            "midi": 58,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/26",
+            "midi": 59,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/27",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/28",
+            "midi": 61,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/29",
+            "midi": 62,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/30",
+            "midi": 63,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/31",
+            "midi": 64,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/0",
+            "midi": 50,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/1",
+            "midi": 51,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/2",
+            "midi": 52,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/3",
+            "midi": 53,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/4",
+            "midi": 54,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/5",
+            "midi": 55,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/6",
+            "midi": 56,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/7",
+            "midi": 57,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/8",
+            "midi": 58,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/9",
+            "midi": 59,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/10",
+            "midi": 60,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/11",
+            "midi": 61,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/12",
+            "midi": 50,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/13",
+            "midi": 51,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/14",
+            "midi": 52,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/15",
+            "midi": 53,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          }
+        ],
+        "sections": {
+          "Bridge": 16,
+          "Chorus": 32,
+          "Verse": 48
+        },
+        "total": 96
+      },
+      "kind": "catalog"
+    },
+    "input": {
+      "data": {
+        "tracks": [
+          {
+            "sections": [
+              {
+                "base_midi": 45,
+                "grains": 48,
+                "name": "Verse"
+              },
+              {
+                "base_midi": 57,
+                "grains": 32,
+                "name": "Chorus"
+              }
+            ],
+            "title": "Ember Line"
+          },
+          {
+            "sections": [
+              {
+                "base_midi": 50,
+                "grains": 16,
+                "name": "Bridge"
+              }
+            ],
+            "title": "Static Bloom"
+          }
+        ]
+      },
+      "kind": "catalog_json"
+    },
+    "render": {
+      "data": {
+        "contract": "Musical Scene as source of truth (Open Music Creation System)",
+        "tempo_bpm": 96,
+        "title": "Bench Composition Scene",
+        "tracks": [
+          {
+            "notes": [
+              {
+                "dur": 0.25,
+                "freq": 261.6256,
+                "grain_id": "Static Bloom/Bridge/10",
+                "midi": 60,
+                "start": 0.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 184.9972,
+                "grain_id": "Static Bloom/Bridge/4",
+                "midi": 54,
+                "start": 0.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 146.8324,
+                "grain_id": "Static Bloom/Bridge/12",
+                "midi": 50,
+                "start": 0.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 155.5635,
+                "grain_id": "Static Bloom/Bridge/1",
+                "midi": 51,
+                "start": 0.75
+              }
+            ],
+            "section": "Bridge"
+          },
+          {
+            "notes": [
+              {
+                "dur": 0.25,
+                "freq": 277.1826,
+                "grain_id": "Ember Line/Chorus/4",
+                "midi": 61,
+                "start": 0.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 311.127,
+                "grain_id": "Ember Line/Chorus/6",
+                "midi": 63,
+                "start": 0.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 415.3047,
+                "grain_id": "Ember Line/Chorus/23",
+                "midi": 68,
+                "start": 0.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 261.6256,
+                "grain_id": "Ember Line/Chorus/3",
+                "midi": 60,
+                "start": 0.75
+              },
+              {
+                "dur": 0.25,
+                "freq": 233.0819,
+                "grain_id": "Ember Line/Chorus/13",
+                "midi": 58,
+                "start": 1.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 246.9417,
+                "grain_id": "Ember Line/Chorus/2",
+                "midi": 59,
+                "start": 1.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 293.6648,
+                "grain_id": "Ember Line/Chorus/5",
+                "midi": 62,
+                "start": 1.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 261.6256,
+                "grain_id": "Ember Line/Chorus/27",
+                "midi": 60,
+                "start": 1.75
+              }
+            ],
+            "section": "Chorus"
+          },
+          {
+            "notes": [
+              {
+                "dur": 0.25,
+                "freq": 123.4708,
+                "grain_id": "Ember Line/Verse/26",
+                "midi": 47,
+                "start": 0.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 138.5913,
+                "grain_id": "Ember Line/Verse/4",
+                "midi": 49,
+                "start": 0.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 130.8128,
+                "grain_id": "Ember Line/Verse/15",
+                "midi": 48,
+                "start": 0.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 146.8324,
+                "grain_id": "Ember Line/Verse/5",
+                "midi": 50,
+                "start": 0.75
+              },
+              {
+                "dur": 0.25,
+                "freq": 207.6523,
+                "grain_id": "Ember Line/Verse/35",
+                "midi": 56,
+                "start": 1.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 130.8128,
+                "grain_id": "Ember Line/Verse/27",
+                "midi": 48,
+                "start": 1.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 130.8128,
+                "grain_id": "Ember Line/Verse/3",
+                "midi": 48,
+                "start": 1.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 110.0,
+                "grain_id": "Ember Line/Verse/36",
+                "midi": 45,
+                "start": 1.75
+              },
+              {
+                "dur": 0.25,
+                "freq": 164.8138,
+                "grain_id": "Ember Line/Verse/7",
+                "midi": 52,
+                "start": 2.0
+              },
+              {
+                "dur": 0.25,
+                "freq": 123.4708,
+                "grain_id": "Ember Line/Verse/14",
+                "midi": 47,
+                "start": 2.25
+              },
+              {
+                "dur": 0.25,
+                "freq": 138.5913,
+                "grain_id": "Ember Line/Verse/40",
+                "midi": 49,
+                "start": 2.5
+              },
+              {
+                "dur": 0.25,
+                "freq": 138.5913,
+                "grain_id": "Ember Line/Verse/40",
+                "midi": 49,
+                "start": 2.75
+              }
+            ],
+            "section": "Verse"
+          }
+        ]
+      },
+      "kind": "scene"
+    },
+    "transform": {
+      "data": {
+        "count": 24,
+        "draws": [
+          {
+            "grain_id": "Static Bloom/Bridge/10",
+            "midi": 60,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/4",
+            "midi": 54,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/12",
+            "midi": 50,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Static Bloom/Bridge/1",
+            "midi": 51,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/4",
+            "midi": 61,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/6",
+            "midi": 63,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/23",
+            "midi": 68,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/3",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/13",
+            "midi": 58,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/2",
+            "midi": 59,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/5",
+            "midi": 62,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Chorus/27",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/26",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/4",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/15",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/5",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/35",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/27",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/3",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/36",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/7",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/14",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/40",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "grain_id": "Ember Line/Verse/40",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          }
+        ],
+        "section_plan": {
+          "Bridge": 4,
+          "Chorus": 8,
+          "Verse": 12
+        }
+      },
+      "kind": "sample"
+    },
+    "transform_2": {
+      "data": {
+        "division": 12,
+        "events": [
+          {
+            "freq": 261.6256,
+            "grain_id": "Static Bloom/Bridge/10",
+            "midi": 60,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "freq": 184.9972,
+            "grain_id": "Static Bloom/Bridge/4",
+            "midi": 54,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "freq": 146.8324,
+            "grain_id": "Static Bloom/Bridge/12",
+            "midi": 50,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "freq": 155.5635,
+            "grain_id": "Static Bloom/Bridge/1",
+            "midi": 51,
+            "section": "Bridge",
+            "track": "Static Bloom"
+          },
+          {
+            "freq": 277.1826,
+            "grain_id": "Ember Line/Chorus/4",
+            "midi": 61,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 311.127,
+            "grain_id": "Ember Line/Chorus/6",
+            "midi": 63,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 415.3047,
+            "grain_id": "Ember Line/Chorus/23",
+            "midi": 68,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 261.6256,
+            "grain_id": "Ember Line/Chorus/3",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 233.0819,
+            "grain_id": "Ember Line/Chorus/13",
+            "midi": 58,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 246.9417,
+            "grain_id": "Ember Line/Chorus/2",
+            "midi": 59,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 293.6648,
+            "grain_id": "Ember Line/Chorus/5",
+            "midi": 62,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 261.6256,
+            "grain_id": "Ember Line/Chorus/27",
+            "midi": 60,
+            "section": "Chorus",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 123.4708,
+            "grain_id": "Ember Line/Verse/26",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 138.5913,
+            "grain_id": "Ember Line/Verse/4",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 130.8128,
+            "grain_id": "Ember Line/Verse/15",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 146.8324,
+            "grain_id": "Ember Line/Verse/5",
+            "midi": 50,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 207.6523,
+            "grain_id": "Ember Line/Verse/35",
+            "midi": 56,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 130.8128,
+            "grain_id": "Ember Line/Verse/27",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 130.8128,
+            "grain_id": "Ember Line/Verse/3",
+            "midi": 48,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 110.0,
+            "grain_id": "Ember Line/Verse/36",
+            "midi": 45,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 164.8138,
+            "grain_id": "Ember Line/Verse/7",
+            "midi": 52,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 123.4708,
+            "grain_id": "Ember Line/Verse/14",
+            "midi": 47,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 138.5913,
+            "grain_id": "Ember Line/Verse/40",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          },
+          {
+            "freq": 138.5913,
+            "grain_id": "Ember Line/Verse/40",
+            "midi": 49,
+            "section": "Verse",
+            "track": "Ember Line"
+          }
+        ]
+      },
+      "kind": "composition"
+    }
+  },
+  "status": "completed"
+}
